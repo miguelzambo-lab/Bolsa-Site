@@ -12,75 +12,95 @@
 </head>
 
 <body>
-  <header>
-    <img class="a" src="imagens/site-logo.svg" alt="">
-    <div class="escrita-header">
-      <nav>
-        <a class="home" href="#">home</a>
-        <a href="#">new</a>
-        <a href="#">bags</a>
-        <a href="#">backpacs</a>
-        <a href="#">cosmet bags</a>
-        <a href="#">about us</a>
-        <a href="#">contact</a>
-      </nav>
+  <header class="header">
+    <div class="logo">
+      <img src="imagens/site-logo.svg" alt="Handmade bags">
     </div>
-    <img src="imagens/carrinho.svg" alt="">
+    <nav class="nav">
+      <a class="active" href="#">Home</a>
+      <a href="#">New</a>
+      <a href="#">Bags</a>
+      <a href="#">Backpacs</a>
+      <a href="#">Cosmetic bags</a>
+      <a href="#">About us</a>
+      <a href="#">Contact</a>
+    </nav>
+    <div class="carrinho">
+      <img src="imagens/carrinho.svg" alt="Carrinho">
+    </div>
   </header>
-  <div class="imagem-meio">
- <div class="texto">
-      <h1>New collection</h1>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>New<br>collection</h1>
       <p>The highest quality products, sewn in Ireland from Irish materials. Quality and durability for years.</p>
-      <a class="botao" href="#">New collection</a>
+      <a class="btn-primary" href="#">New collection</a>
     </div>
-  </div>
-  <div class="bolsas">
-    <div class="bolsa">
-      <img src="imagens/bolsas/1.webp" alt="">
-      <h2>Backpack Sandra</h2>
-      <p>80 USD</p>
+  </section>
+
+  <main class="container">
+    <section class="products-grid">
+      <!-- Linha 1: Mochilas -->
+      <article class="card">
+        <div class="img-wrapper"><img src="imagens/bolsas/1.webp" alt="Backpack Sandra"></div>
+        <h3>Backpack Sandra</h3>
+        <p>80 USD</p>
+      </article>
+      <article class="card">
+        <div class="img-wrapper"><img src="imagens/bolsas/2.webp" alt="Backpack Emily"></div>
+        <h3>Backpack Emily</h3>
+        <p>80 USD</p>
+      </article>
+      <article class="card">
+        <div class="img-wrapper"><img src="imagens/bolsas/3.webp" alt="Backpack Natalie"></div>
+        <h3>Backpack Natalie</h3>
+        <p>80 USD</p>
+      </article>
+      <article class="card">
+        <div class="img-wrapper"><img src="imagens/bolsas/4.webp" alt="Backpack Lily"></div>
+        <h3>Backpack Lily</h3>
+        <p>80 USD</p>
+      </article>
+
+      <!-- Linha 2: Bolsas -->
+      <article class="card">
+        <div class="img-wrapper"><img src="imagens/bolsas/5.webp" alt="Bag Sandra"></div>
+        <h3>Bag Sandra</h3>
+        <p>60 USD</p>
+      </article>
+      <article class="card">
+        <div class="img-wrapper"><img src="imagens/bolsas/6.webp" alt="Bag Jenny"></div>
+        <h3>Bag Jenny</h3>
+        <p>60 USD</p>
+      </article>
+      <article class="card">
+        <div class="img-wrapper"><img src="imagens/bolsas/7.webp" alt="Bag Catherine"></div>
+        <h3>Bag Catherine</h3>
+        <p>60 USD</p>
+      </article>
+      <article class="card">
+        <div class="img-wrapper"><img src="imagens/bolsas/8.webp" alt="Bag Mary"></div>
+        <h3>Bag Mary</h3>
+        <p>60 USD</p>
+      </article>
+
+
+  <footer class="footer">
+    <div class="social-links">
+      <a href="#"><img src="imagens/facebook-logo.svg" alt="Facebook"></a>
+      <a href="#"><img src="imagens/instagram-logo.svg" alt="Instagram"></a>
+      <a href="#"><img src="imagens/tiktok-logo.svg" alt="TikTok"></a>
     </div>
-    <div class="bolsa">
-      <img src="imagens/bolsas/2.webp" alt="">
-      <h2>Backpack Emily</h2>
-      <p>80 USD</p>
+    <nav class="footer-nav">
+      <a href="#">Shipping costs</a>
+      <a href="#">Privacy policy</a>
+      <a href="#">Terms and conditions</a>
+      <a href="#">Contact</a>
+    </nav>
+    <div class="copyright">
+      <p>A website created in the WebWave website builder.</p>
     </div>
-    <div class="bolsa">
-      <img src="imagens/bolsas/3.webp" alt="">
-      <h2>Backpack Natalie</h2>
-      <p>80 USD</p>
-    </div>
-    <div class="bolsa">
-      <img src="imagens/bolsas/4.webp" alt="">
-      <h2>Backpack Lily</h2>
-      <p>80 USD</p>
-    </div>  
-    <div class="bolsa">
-      <img src="imagens/bolsas/5.webp" alt="">
-      <h2>Bag Sandra</h2>
-      <p>80 USD</p>
-    </div>
-    <div class="bolsa">
-      <img src="imagens/bolsas/6.webp" alt="">
-      <h2>Bag jenny</h2>
-      <p>80 USD</p>
-    </div>
-    <div class="bolsa">
-      <img src="imagens/bolsas/7.webp" alt="">
-      <h2>Bag Catherine</h2>
-      <p>80 USD</p>
-    </div>
-    <div class="bolsa">
-      <img src="imagens/bolsas/8.webp" alt="">
-      <h2>Bag Mary</h2>
-      <p>80 USD</p>
-    </div>
-  </div>
-  <div class="imagens">
-    <img src="imagens/facebook-logo.svg" alt="">
-    <img src="imagens/instagram-logo.svg" alt="">
-    <img src="imagens/tiktok-logo.svg" alt="">
-  </div>
+  </footer>
 </body>
 
 </html>
